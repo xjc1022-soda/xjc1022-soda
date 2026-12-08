@@ -21,4 +21,4 @@ Multimodal & self-supervised pretraining · Interpretable clinical AI · LLM age
 Python · PyTorch (multi-GPU DDP) · LoRA · Variational inference · SQL · Linux · Weights & Biases
 
 #### 📫 Contact
-xu.gary20011022@gmail.com
+xu.gary20011022@gmail.com · [Google Scholar](https://scholar.google.com/citations?user=DnEwgCQAAAAJ)
