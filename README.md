@@ -10,7 +10,7 @@ I build **label-efficient, calibrated and interpretable models for physiological
 - **From Token to Rhythm: A Multi-Scale Approach for ECG-Language Pretraining**\
   Fuying Wang\*, **Jiacheng Xu**\*, Lequan Yu · *ICML 2025* · [code](https://github.com/HKU-MedAI/MELP)
 - **Bayesian Nonparametric Survival Analysis via Deep Dirichlet Process**\
-  **Jiacheng Xu**, Tsai Hor Chan, Fuying Wang, Guosheng Yin, Lequan Yu · *Neural Networks* (accepted)
+  **Jiacheng Xu**, Tsai Hor Chan, Fuying Wang, Guosheng Yin, Lequan Yu · *Neural Networks* (accepted) · [code](https://github.com/HKU-MedAI/DDPSurv-net)
 
 \* equal contribution
 
